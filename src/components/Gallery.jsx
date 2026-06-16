@@ -18,8 +18,8 @@ const CONFIG = {
 };
 
 // Toggle this when there is a new event.
-// When enabled, images are auto-loaded from src/assets with filename pattern: event*.*
-const SHOW_SPECIAL_COLLABORATION = false;
+// When enabled, images are auto-loaded from the selected event asset folder.
+const SHOW_SPECIAL_COLLABORATION = true;
 
 const GALLERY_IMAGES = [
   { src: slider1, alt: 'Gallery Image 1' },
@@ -30,7 +30,7 @@ const GALLERY_IMAGES = [
   { src: slider6, alt: 'Gallery Image 6' },
 ];
 
-const COLLAB_IMAGE_MODULES = import.meta.glob('../assets/event*.*', {
+const COLLAB_IMAGE_MODULES = import.meta.glob('../assets/event2/event*.*', {
   eager: true,
   import: 'default',
 });
