@@ -165,7 +165,7 @@ export default function Gallery() {
       {SHOW_SPECIAL_COLLABORATION && COLLAB_IMAGES.length > 0 ? (
         <>
           <div
-            className="px-4 sm:px-6 lg:px-8 mt-8 reveal"
+            className="px-4 sm:px-6 lg:px-8 mt-14 sm:mt-16 reveal"
             style={{ transitionDelay: `${CONFIG.reveal.delayMs}ms` }}
           >
             <h3 className="text-lg font-semibold text-gray-900 text-center">Special Collaboration</h3>
